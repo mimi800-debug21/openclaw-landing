@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OpenClaw — Der KI-Agent, der mitdenkt</title>
+    <meta name="description" content="OpenClaw: Dein intelligenter KI-Assistent für Automation, Kreativität und echte Gespräche.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="nav" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <span class="logo-icon">⚡</span>
+                <span class="logo-text">OpenClaw</span>
+            </a>
+            <div class="nav-links">
+                <a href="#features" class="nav-link">Features</a>
+                <a href="#capabilities" class="nav-link">Fähigkeiten</a>
+                <a href="#vision" class="nav-link">Vision</a>
+                <a href="#cta" class="btn btn-primary">Loslegen</a>
+            </div>
+            <button class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-bg">
+            <div class="gradient-orb orb-1"></div>
+            <div class="gradient-orb orb-2"></div>
+            <div class="gradient-orb orb-3"></div>
+            <div class="noise-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <div class="badge" data-animate="fade-up">
+                <span class="badge-dot"></span>
+                Neu: OpenClaw v2.0 ist live
+            </div>
+            <h1 class="hero-title" data-animate="fade-up" data-delay="100">
+                Der KI-Agent,<br>
+                der <span class="gradient-text">mitdenkt</span>
+            </h1>
+            <p class="hero-subtitle" data-animate="fade-up" data-delay="200">
+                Kein Chatbot. Ein echter Companion. OpenClaw versteht Kontext, 
+                erinnert sich an Details und handelt proaktiv — wie ein Mensch, nur schneller.
+            </p>
+            <div class="hero-cta" data-animate="fade-up" data-delay="300">
+                <a href="#cta" class="btn btn-large btn-primary">
+                    <span>Kostenlos testen</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M5 12h14M12 5l7 7-7 7"/>
+                    </svg>
+                </a>
+                <a href="#features" class="btn btn-large btn-secondary">
+                    <span>Demo ansehen</span>
+                </a>
+            </div>
+            <div class="hero-stats" data-animate="fade-up" data-delay="400">
+                <div class="stat">
+                    <span class="stat-number" data-count="50000">0</span><span class="stat-suffix">+</span>
+                    <span class="stat-label">Nutzer</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number" data-count="99">0</span><span class="stat-suffix">%</span>
+                    <span class="stat-label">Zufriedenheit</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number" data-count="0.3">0</span><span class="stat-suffix">s</span>
+                    <span class="stat-label">Reaktionszeit</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-visual" data-animate="scale-in" data-delay="200">
+            <div class="interface-preview">
+                <div class="interface-header">
+                    <div class="interface-dots">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                    <span class="interface-title">OpenClaw Session</span>
+                </div>
+                <div class="interface-content">
+                    <div class="message message-ai">
+                        <div class="message-avatar">⚡</div>
+                        <div class="message-bubble">
+                            <p>Hab dich erwartet. Was wollen wir heute bauen? 🚀</p>
+                        </div>
+                    </div>
+                    <div class="message message-user">
+                        <div class="message-bubble">
+                            <p>Ich brauche eine Landing Page im Framer-Style</p>
+                        </div>
+                        <div class="message-avatar">👤</div>
+                    </div>
+                    <div class="message message-ai typing">
+                        <div class="message-avatar">⚡</div>
+                        <div class="message-bubble">
+                            <div class="typing-indicator">
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="interface-input">
+                    <span class="input-placeholder">Schreib etwas...</span>
+                    <span class="input-icon">➤</span>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <span>Scroll für mehr</span>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+        <div class="section-header">
+            <span class="section-badge">Warum OpenClaw?</span>
+            <h2 class="section-title">Etwas anders als<br>der Rest</h2>
+            <p class="section-subtitle">Während andere KIs nur antworten, versteht OpenClaw — und handelt.</p>
+        </div>
+        <div class="features-grid">
+            <div class="feature-card" data-animate="slide-up">
+                <div class="feature-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+                    </svg>
+                </div>
+                <h3 class="feature-title">Kontextbasiertes Denken</h3>
+                <p class="feature-desc">Erinnert sich an frühere Gespräche, deine Vorlieben und aktuelle Projekte. Kein ständiges Wiederholen.</p>
+                <div class="feature-link">
+                    <span>Mehr erfahren</span>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M5 12h14M12 5l7 7-7 7"/>
+                    </svg>
+                </div>
+            </div>
+            <div class="feature-card feature-card-highlight" data-animate="slide-up" data-delay="100">
+                <div class="feature-glow"></div>
+                <div class="feature-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <path d="M13 10V3L4 14h7v7l9-11h-7z"/>
+                    </svg>
+                </div>
+                <h3 class="feature-title">Proaktivität</h3>
+                <p class="feature-desc">Erkennt, wann er gebraucht wird. Schlägt Lösungen vor, bevor du nachfragst. Arbeitet im Hintergrund.</p>
+                <div class="feature-link">
+                    <span>Mehr erfahren</span>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M5 12h14M12 5l7 7-7 7"/>
+                    </svg>
+                </div>
+            </div>
+            <div class="feature-card" data-animate="slide-up" data-delay="200">
+                <div class="feature-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <path d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/>
+                    </svg>
+                </div>
+                <h3 class="feature-title">Datensouveränität</h3>
+                <p class="feature-desc">Lokal first. Verschlüsselt. Deine Daten bleiben deine Daten — bei dir oder in der Cloud deiner Wahl.</p>
+                <div class="feature-link">
+                    <span>Mehr erfahren</span>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M5 12h14M12 5l7 7-7 7"/>
+                    </svg>
+                </div>
+            </div>
+            <div class="feature-card" data-animate="slide-up" data-delay="300">
+                <div class="feature-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <path d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"/>
+                    </svg>
+                </div>
+                <h3 class="feature-title">Multi-Plattform</h3>
+                <p class="feature-desc">Telegram, WhatsApp, Discord, Web, Desktop — überall derselbe Claw. Synchronisiert in Echtzeit.</p>
+                <div class="feature-link">
+                    <span>Mehr erfahren</span>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M5 12h14M12 5l7 7-7 7"/>
+                    </svg>
+                </div>
+            </div>
+            <div class="feature-card" data-animate="slide-up" data-delay="400">
+                <div class="feature-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <path d="M19.428 15.428a2 2 0 00-1.022-.547l-2.384-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"/>
+                    </svg>
+                </div>
+                <h3 class="feature-title">Tool-Integration</h3>
+                <p class="feature-desc">Browser-Automation, Code-Editor, Bildschirmsteuerung, Dateisystem — OpenClaw kann alles bedienen.</p>
+                <div class="feature-link">
+                    <span>Mehr erfahren</span>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M5 12h14M12 5l7 7-7 7"/>
+                    </svg>
+                </div>
+            </div>
+            <div class="feature-card" data-animate="slide-up" data-delay="500">
+                <div class="feature-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <path d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"/>
+                    </svg>
+                </div>
+                <h3 class="feature-title">Vision & Bild</h3>
+                <p class="feature-desc">Screenshots analysieren, Diagramme verstehen, UI-Elemente erkennen — OpenClaw kann sehen.</p>
+                <div class="feature-link">
+                    <span>Mehr erfahren</span>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M5 12h14M12 5l7 7-7 7"/>
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Capabilities Section -->
+    <section class="capabilities" id="capabilities">
+        <div class="capabilities-bg">
+            <div class="gradient-orb orb-large"></div>
+        </div>
+        <div class="capabilities-content">
+            <div class="capabilities-text">
+                <span class="section-badge">Fähigkeiten</span>
+                <h2 class="section-title">Was OpenClaw<br>alles kann</h2>
+                <p class="section-subtitle">Von einfachen Aufgaben bis komplexen Workflows — dein persönlicher Assistent für alles.</p>
+                
+                <div class="capability-list">
+                    <div class="capability-item" data-animate="fade-right">
+                        <div class="capability-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"/>
+                            </svg>
+                        </div>
+                        <div class="capability-info">
+                            <h4>Code schreiben & debuggen</h4>
+                            <p>Python, JavaScript, Go, Rust — und kann es direkt ausführen</p>
+                        </div>
+                    </div>
+                    <div class="capability-item" data-animate="fade-right" data-delay="100">
+                        <div class="capability-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9"/>
+                            </svg>
+                        </div>
+                        <div class="capability-info">
+                            <h4>Websites durchsuchen</h4>
+                            <p>Recherchiert aktuelle Informationen in Echtzeit</p>
+                        </div>
+                    </div>
+                    <div class="capability-item" data-animate="fade-right" data-delay="200">
+                        <div class="capability-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/>
+                            </svg>
+                        </div>
+                        <div class="capability-info">
+                            <h4>Dokumente verarbeiten</h4>
+                            <p>Liest, analysiert und zusammengefasst PDFs, Bilder, Text</p>
+                        </div>
+                    </div>
+                    <div class="capability-item" data-animate="fade-right" data-delay="300">
+                        <div class="capability-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/>
+                            </svg>
+                        </div>
+                        <div class="capability-info">
+                            <h4>Kalender & Erinnerungen</h4>
+                            <p>Verwaltet Termine, setzt Erinnerungen, checkt E-Mails</p>
+                        </div>
+                    </div>
+                    <div class="capability-item" data-animate="fade-right" data-delay="400">
+                        <div class="capability-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M4 5a1 1 0 011-1h14a1 1 0 011 1v2a1 1 0 01-1 1H5a1 1 0 01-1-1V5zM4 13a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H5a1 1 0 01-1-1v-6zM16 13a1 1 0 011-1h2a1 1 0 011 1v6a1 1 0 01-1 1h-2a1 1 0 01-1-1v-6z"/>
+                            </svg>
+                        </div>
+                        <div class="capability-info">
+                            <h4>Automatisieren</h4>
+                            <p>Erledigt wiederholende Aufgaben, kümmert sich im Hintergrund</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="capabilities-visual" data-animate="fade-left">
+                <div class="code-window">
+                    <div class="code-header">
+                        <div class="code-dots">
+                            <span class="dot-red"></span>
+                            <span class="dot-yellow"></span>
+                            <span class="dot-green"></span>
+                        </div>
+                        <span class="code-title">openclaw_session.py</span>
+                    </div>
+                    <div class="code-content">
+                        <pre><code><span class="code-keyword">from</span> <span class="code-variable">openclaw</span> <span class="code-keyword">import</span> <span class="code-variable">Agent</span>
+
+<span class="code-comment"># Initialize with personality</span>
+claw = Agent(
+    name=<span class="code-string">"MeinClaw"</span>,
+    vibe=<span class="code-string">"chill_but_competent"</span>,
+    memory=<span class="code-string">"persistent"</span>
+)
+
+<span class="code-comment"># Just talk naturally</span>
+claw.chat(<span class="code-string">"Erstelle mir eine Website"</span>)
+
+<span class="code-comment"># Or go full automation</span>
+claw.schedule(<span class="code-string">"tägliche_checks"</span>, 
+             cron=<span class="code-string">"0 9 * * *"</span>)
+
+claw.run()  <span class="code-comment"># Stay alive</span></code></pre>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Vision Section -->
+    <section class="vision" id="vision">
+        <div class="vision-container">
+            <div class="vision-content">
+                <span class="section-badge dark">Die Vision</span>
+                <h2 class="vision-title">KI, die sich wie ein<br>Partner anfühlt</h2>
+                <p class="vision-text">
+                    Wir bauen nicht nur einen Chatbot. Wir schaffen eine neue Art von Beziehung zwischen Mensch und Maschine. 
+                    Eine, die auf Vertrauen, Kontinuität und echtem Verständnis basiert.
+                </p>
+                <div class="vision-features">
+                    <div class="vision-feature">
+                        <div class="vision-feature-icon">🧠</div>
+                        <h4>Langzeitgedächtnis</h4>
+                        <p>Erinnert sich an Details über Wochen und Monate</p>
+                    </div>
+                    <div class="vision-feature">
+                        <div class="vision-feature-icon">🎯</div>
+                        <h4>Zielorientiert</h4>
+                        <p>Versteht deine Absichten, nicht nur deine Befehle</p>
+                    </div>
+                    <div class="vision-feature">
+                        <div class="vision-feature-icon">🔒</div>
+                        <h4>Privat by Design</h4>
+                        <p>Kein Datenhandel, keine Überwachung, keine Kompromisse</p>
+                    </div>
+                </div>
+            </div>
+            <div class="vision-visual">
+                <div class="orbit-container">
+                    <div class="orbit orbit-1">
+                        <div class="orbit-item">🤖</div>
+                    </div>
+                    <div class="orbit orbit-2">
+                        <div class="orbit-item">💻</div>
+                    </div>
+                    <div class="orbit orbit-3">
+                        <div class="orbit-item">📱</div>
+                    </div>
+                    <div class="orbit-center">
+                        <span>⚡</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="section-header">
+            <span class="section-badge">Feedback</span>
+            <h2 class="section-title">Was die Community sagt</h2>
+        </div>
+        <div class="testimonials-grid">
+            <div class="testimonial-card" data-animate="fade-up">
+                <div class="testimonial-stars">★★★★★</div>
+                <p class="testimonial-text">"OpenClaw ist ein Gamechanger. Ich nutze ihn für meine gesamte Entwicklungs-Arbeit. Der kann nicht nur Code schreiben, sondern wirklich mitdenken."</p>
+                <div class="testimonial-author">
+                    <div class="testimonial-avatar">MK</div>
+                    <div class="testimonial-info">
+                        <span class="testimonial-name">Marc K.</span>
+                        <span class="testimonial-role">Full-Stack Developer</span>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card" data-animate="fade-up" data-delay="100">
+                <div class="testimonial-stars">★★★★★</div>
+                <p class="testimonial-text">"Endlich ein KI-Assistent, der meinen Workflow nicht unterbricht, sondern verbessert. Die Tool-Integrationen sind unglaublich mächtig."</p>
+                <div class="testimonial-author">
+                    <div class="testimonial-avatar">SL</div>
+                    <div class="testimonial-info">
+                        <span class="testimonial-name">Sarah L.</span>
+                        <span class="testimonial-role">Product Designer</span>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card" data-animate="fade-up" data-delay="200">
+                <div class="testimonial-stars">★★★★★</div>
+                <p class="testimonial-text">"Die lokale Ausführung war der Verkaufsargument. Meine Daten bleiben meine Daten. Aber trotzdem smarter als jedes Cloud-Produkt."</p>
+                <div class="testimonial-author">
+                    <div class="testimonial-avatar">TH</div>
+                    <div class="testimonial-info">
+                        <span class="testimonial-name">Thomas H.</span>
+                        <span class="testimonial-role">Security Consultant</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta" id="cta">
+        <div class="cta-bg">
+            <div class="gradient-orb cta-orb-1"></div>
+            <div class="gradient-orb cta-orb-2"></div>
+        </div>
+        <div class="cta-content">
+            <h2 class="cta-title">Bereit für den<br>besten KI-Agent?</h2>
+            <p class="cta-subtitle">Kostenlos starten. Keine Kreditkarte nötig. Lokal oder Cloud — du entscheidest.</p>
+            <div class="cta-buttons">
+                <a href="#" class="btn btn-large btn-glow">
+                    <span>Jetzt kostenlos testen</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M5 12h14M12 5l7 7-7 7"/>
+                    </svg>
+                </a>
+                <a href="#" class="btn btn-large btn-ghost">
+                    <span>GitHub ansehen</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <a href="#" class="footer-logo">
+                    <span class="logo-icon">⚡</span>
+                    <span class="logo-text">OpenClaw</span>
+                </a>
+                <p class="footer-text">Der KI-Agent, der mitdenkt. Open Source. Lokal first. Für jeden.</p>
+                <div class="footer-social">
+                    <a href="#" class="social-link">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                    </a>
+                    <a href="#" class="social-link">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.498 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"/></svg>
+                    </a>
+                    <a href="#" class="social-link">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                    </a>
+                    <a href="#" class="social-link">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.017 0C5.396 0 .029 5.367.029 11.987c0 5.079 3.158 9.417 7.618 11.162-.105-.949-.199-2.403.041-3.439.219-.937 1.406-5.957 1.406-5.957s-.359-.72-.359-1.781c0-1.663.967-2.911 2.168-2.911 1.024 0 1.518.769 1.518 1.688 0 1.029-.653 2.567-.992 3.992-.285 1.193.6 2.165 1.775 2.165 2.128 0 3.768-2.245 3.768-5.487 0-2.861-2.063-4.869-5.008-4.869-3.41 0-5.409 2.562-5.409 5.199 0 1.033.394 2.143.889 2.741.099.12.112.225.085.345-.09.375-.293 1.199-.334 1.363-.053.225-.172.271-.401.165-1.495-.69-2.433-2.878-2.433-4.646 0-3.776 2.748-7.252 7.92-7.252 4.158 0 7.392 2.967 7.392 6.923 0 4.135-2.607 7.462-6.233 7.462-1.214 0-2.354-.629-2.758-1.379l-.749 2.848c-.269 1.045-1.004 2.352-1.498 3.146 1.123.345 2.306.535 3.55.535 6.607 0 11.985-5.365 11.985-11.987C23.97 5.39 18.592.026 11.985.026L12.017 0z"/></svg>
+                    </a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <div class="footer-column">
+                    <h4>Produkt</h4>
+                    <a href="#">Features</a>
+                    <a href="#">Preise</a>
+                    <a href="#">Download</a>
+                    <a href="#">Updates</a>
+                </div>
+                <div class="footer-column">
+                    <h4>Dokumentation</h4>
+                    <a href="#">Getting Started</a>
+                    <a href="#">API</a>
+                    <a href="#">Tutorials</a>
+                    <a href="#">FAQ</a>
+                </div>
+                <div class="footer-column">
+                    <h4>Community</h4>
+                    <a href="#">Discord</a>
+                    <a href="#">GitHub</a>
+                    <a href="#">Forum</a>
+                    <a href="#">Blog</a>
+                </div>
+                <div class="footer-column">
+                    <h4>Rechtliches</h4>
+                    <a href="#">Datenschutz</a>
+                    <a href="#">AGB</a>
+                    <a href="#">Impressum</a>
+                    <a href="#">Lizenz</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2025 OpenClaw. Open Source unter MIT Lizenz. ❤️</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
